@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Gilang Maza Saputra</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #e9edf3;
+    color: #263247;
+    padding: 35px 15px;
+}
+
+.cv {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+    min-height: 1050px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: #142b49;
+    color: white;
+    padding: 35px 25px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile img {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #5ca9e9;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.profile p {
+    color: #a9d5ff;
+    font-size: 13px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+.sidebar h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #65b8ff;
+    border-bottom: 2px solid #47749e;
+    padding-bottom: 10px;
+    margin: 28px 0 15px;
+}
+
+.contact p {
+    font-size: 13px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.contact strong {
+    display: block;
+    color: #9dcfff;
+    margin-bottom: 3px;
+}
+
+.soft-skills li {
+    list-style: none;
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding-left: 17px;
+    position: relative;
+}
+
+.soft-skills li::before {
+    content: "●";
+    color: #65b8ff;
+    position: absolute;
+    left: 0;
+}
+
+/* MAIN CONTENT */
+.content {
+    padding: 45px 35px;
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section h2 {
+    font-size: 19px;
+    color: #142b49;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #2996e8;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #596579;
+    text-align: justify;
+}
+
+.education {
+    border-left: 3px solid #2996e8;
+    padding-left: 18px;
+}
+
+.education h3 {
+    font-size: 17px;
+    color: #142b49;
+    margin-bottom: 7px;
+}
+
+.education span {
+    color: #2996e8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.education p {
+    margin-top: 8px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.skill {
+    background: #f1f6fc;
+    border-left: 4px solid #2996e8;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #263c58;
+}
+
+.footer {
+    margin-top: 60px;
+    font-size: 11px;
+    color: #8793a3;
+    text-align: center;
+}
+
+/* PRINT */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .cv {
+        box-shadow: none;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 650px) {
+    .cv {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        padding: 30px 23px;
+    }
+
+    .sidebar {
+        padding: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="profile">
+
+            <!-- GANTI foto-profil.jpg DENGAN NAMA FILE FOTO -->
+            <img src="foto-profil.jpg"
+                 alt="Foto Profil Gilang Maza Saputra">
+
+            <h1>Gilang Maza Saputra</h1>
+            <p>STUDENT | TKJ</p>
+
+        </div>
+
+        <div class="contact">
+            <h2>Kontak</h2>
+
+            <p>
+                <strong>Email</strong>
+                gilangmaza9@gmail.com
+            </p>
+
+            <p>
+                <strong>Telepon</strong>
+                +62 831-0713-3738
+            </p>
+
+            <p>
+                <strong>Sekolah</strong>
+                SMK BM3
+            </p>
+        </div>
+
+        <div class="soft-skills">
+            <h2>Soft Skills</h2>
+
+            <ul>
+                <li>Komunikasi</li>
+                <li>Kerja Sama Tim</li>
+                <li>Problem Solving</li>
+                <li>Manajemen Waktu</li>
+                <li>Berpikir Kritis</li>
+                <li>Adaptasi</li>
+                <li>Disiplin dan Tanggung Jawab</li>
+            </ul>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <section class="section">
+            <h2>Profil Diri</h2>
+
+            <p>
+                Saya merupakan siswa SMK BM3 yang memiliki minat
+                dalam bidang Teknik Komputer dan Jaringan (TKJ).
+                Memiliki ketertarikan pada konfigurasi jaringan,
+                administrasi sistem Linux, perangkat keras komputer,
+                serta pengembangan web dasar. Saya senang mempelajari
+                teknologi baru dan mengembangkan kemampuan melalui
+                praktik secara langsung.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Pendidikan</h2>
+
+            <div class="education">
+                <h3>SMK BM3</h3>
+                <span>2025 – Sekarang</span>
+
+                <p>
+                    Pendidikan Sekolah Menengah Kejuruan dengan
+                    fokus pembelajaran teknologi komputer dan
+                    jaringan.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Hard Skills</h2>
+
+            <div class="skills">
+                <div class="skill">Konfigurasi MikroTik</div>
+                <div class="skill">Hardware Komputer</div>
+                <div class="skill">HTML</div>
+                <div class="skill">Linux</div>
+                <div class="skill">Routing</div>
+                <div class="skill">Konfigurasi Wi-Fi</div>
+                <div class="skill">Dasar Jaringan Komputer</div>
+                <div class="skill">Instalasi Jaringan</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Tujuan Karier</h2>
+
+            <p>
+                Berkeinginan untuk mengembangkan kemampuan di
+                bidang teknologi informasi, khususnya jaringan
+                komputer dan administrasi sistem. Siap belajar,
+                memperoleh pengalaman baru, serta meningkatkan
+                keterampilan untuk menghadapi dunia kerja.
+            </p>
+        </section>
+
+        <div class="footer">
+            © 2026 Gilang Maza Saputra | Curriculum Vitae
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
